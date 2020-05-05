@@ -1,1 +1,1 @@
-Copyright © 2019-2020 Kamron Batman & ModernUO Dev Team, [Release under GPL 3.0](https://github.com/modernuo/ModernUO/blob/master/LICENSE)
+Copyright © 2019-2020 Kamron Batman & ModernUO Dev Team, [released under GPL 3.0](https://github.com/modernuo/ModernUO/blob/master/LICENSE)
