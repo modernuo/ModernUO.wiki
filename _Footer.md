@@ -1,0 +1,1 @@
+Copyright © 2019-2020 The ModernUO Dev Team, [https://github.com/modernuo/ModernUO/blob/master/LICENSE](Release under GPL 3.0)
