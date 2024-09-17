@@ -1,5 +1,5 @@
 ## Getting Started
-- Install prerequisite [requirements](https://github.com/modernuo/ModernUO#requirements)
+- Install prerequisite [requirements](https://github.com/modernuo/ModernUO/wiki/Requirements)
 - Clone this repository (or download the [latest](https://github.com/modernuo/ModernUO/archive/refs/heads/main.zip)):
   - `git clone https://github.com/modernuo/ModernUO.git`
 - Open `ModernUO.sln` to start developing
