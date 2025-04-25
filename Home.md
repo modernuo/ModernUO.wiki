@@ -4,12 +4,12 @@ This wiki will guide you through setting up, configuring, and migrating to Moder
 
 ## 📖 Table of Contents
 
-- [Getting Started](./2.-Getting-Started)
-- [Configuration](./3.-Configuration)
-- [Development Guide](./4.-Development-Guide)
-- [Migrating From RunUO](./5.-Migrating-From-RunUO)
-- [Contributing](./6.-Contributing)
-- [FAQ](./7.-FAQ)
+- [Getting Started](./1.-Getting-Started)
+- [Configuration](./2.-Configuration)
+- [Development Guide](./3.-Development-Guide)
+- [Migrating From RunUO](./4.-Migrating-From-RunUO)
+- [Contributing](./5.-Contributing)
+- [FAQ](./6.-FAQ)
 
 ---
 
@@ -54,4 +54,4 @@ For questions or discussion, join us in the [ModernUO Discord](https://muo.gg/di
 
 # 🛠 Next Steps
 
-👉 Head over to **[Getting Started](./2.-Getting-Started)** to set up your first ModernUO server!
+👉 Head over to **[Getting Started](./1.-Getting-Started)** to set up your first ModernUO server!
