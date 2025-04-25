@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome! 🎉  
 This guide will help you get your first ModernUO server up and running quickly.
 
@@ -16,7 +14,7 @@ Before you start, make sure you have the following installed:
 - [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
 
 ### 🔹 Windows (only)
-
+https://github.com/modernuo/ModernUO/wiki/_new
 - [Visual C++ Redistributable 17](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)
 
 ---
